@@ -104,11 +104,7 @@ int main(void)
   HAL_Delay(300);
   HAL_GPIO_WritePin(LED_PORT, LED_PIN, GPIO_PIN_RESET);
 
-  /* initial read */
-  int8_t rx=0, ry=0, rz=0;
-  float fx=0, fy=0, fz=0, base_x=0, base_y=0, base_z=0;
-  if (LIS302DL_ReadXYZ(&rx, &ry, &rz) == HAL_OK) {
-    fx = (float)rx; fy = (float)ry; fz = (float)rz;
+
   }
   base_x = fx; base_y = fy; base_z = fz;
 
